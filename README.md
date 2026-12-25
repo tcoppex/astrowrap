@@ -1,3 +1,4 @@
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 # AstroWrap
 
@@ -18,6 +19,7 @@ It uses the *Astrodienst Swiss Ephemeris* in accordance to its license.
 A Python script is provided at `tools/utc_params.py` to simplify parameter input. It accepts a named location and local time, then converts the date and time to UTC-compatible arguments for the program.
 
 ```bash
+# python -m pip install pgeocode timezonefinder
 ./bin/astrowrap $(./tools/utc_params.py native Tokyo jp 1986/02/16 --time 10:45)
 ```
 
